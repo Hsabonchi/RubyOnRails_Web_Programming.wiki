@@ -1,7 +1,8 @@
-* > rails d  model Reminder
-* > rails generate model Reminder sent_at:datetime event:references
-* > bundle exec rails db:migrate
-* > bundle exec rails db:migrate
+1. * > rails generate model Reminder sent_at:datetime event:references
+      * rails generate model Refund event:references
+
+2. * > bundle exec rails db:migrate
+3. * > bundle exec rails db:migrate
 
 
 ***
@@ -9,10 +10,20 @@
   * > Add ,type: :uuid. in the migration file --> foreign_key: true, _**type: :uuid**_
 * >change Id from type Integer to type uuid
   * > create_table :reminders,  _**id: :uuid**_ do |t|
+```
+`class CreateRefunds < ActiveRecord::Migration[7.0]`
+  `def change`
+    `create_table :refunds ,  id: :uuid do  |t|`
+      `t.references :event, null: false, foreign_key: true,type: :uuid`
+      `t.timestamps`
+    `end`
+  `end`
+`end`
 
+```
 
 ***
 * **create!** raises an exception while **create** returns the object (unsaved object if it does not pass validations).
 * **save!** raises an error while **save** returns true/false.
 * save does not take attributes, create does.
-* new does not save. new is similar to build in ActiveRecord context. create saves to the database and returns true or false depending on model validations. create! saves to the database but raises an exception if there are errors in model validations (or any other error).
+* new does not save. new is similar to build in ActiveRecord context. create saves to the database and returns true or false depending on model validations. create! saves to the database but raises an exception if there are errors in model validations (or any other error).> 
