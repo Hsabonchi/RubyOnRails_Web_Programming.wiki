@@ -1,8 +1,22 @@
+### * ActiveRecord
+* Team.has_many(:events ,through: :team_event )
+* rails generate model ModelName ColumnOneName:ColumnOneType ColumnTwoName:ColumnTwoType
+* Models are singular (tables are plural)
+* rails generate model Reminder sent_at:datetime event_id:refrences
+* drop table
+* t.references :event, null: false, foreign_key: true, type: :uuid
+
+
+***
+
+
 1. * > `rails generate model ModelName ColumnOneName:ColumnOneType ColumnTwoName:ColumnTwoType`
       * `rails generate model Refund event:references`
       * `rails generate model Reminder sent_at:datetime event:references`
 2. * >change Id from type Integer to type uuid
   * > create_table :reminders,  _**id: :uuid**_ do |t|
+
+## Sample Example
 ```
 `class CreateRefunds < ActiveRecord::Migration[7.0]`
   `def change`
@@ -22,7 +36,6 @@
 * > Error constraint "fk_rails_3793fddbe7" cannot be implemented DETAIL: Key columns "event_id" and "id" are of incompatible types: bigint and uuid.
   * > Add ,type: :uuid. in the migration file --> foreign_key: true,
   _**type: :uuid**_
-
 
 ***
 * **create!** raises an exception while **create** returns the object (unsaved object if it does not pass validations).
