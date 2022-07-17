@@ -42,3 +42,10 @@
 * **save!** raises an error while **save** returns true/false.
 * save does not take attributes, create does.
 * new does not save. new is similar to build in ActiveRecord context. create saves to the database and returns true or false depending on model validations. create! saves to the database but raises an exception if there are errors in model validations (or any other error).> 
+
+
+***
+`   Object.attribute_names
+=> ["id", "event_id", "created_at", "updated_at"]`
+> `Refund.attribute_names`
+> `=> ["id", "event_id", "created_at", "updated_at"]`
