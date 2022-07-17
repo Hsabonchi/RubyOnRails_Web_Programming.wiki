@@ -28,16 +28,17 @@
 `end`
 
 ```
-3. * > Last step is to run `bundle exec rails db:migrate`
-
-
-
+3. * > Last step is to run `bundle exec rails db: migrate`
 ***
 * > Error constraint "fk_rails_3793fddbe7" cannot be implemented DETAIL: Key columns "event_id" and "id" are of incompatible types: bigint and uuid.
   * > Add ,type: :uuid. in the migration file --> foreign_key: true,
   _**type: :uuid**_
-
 ***
+
+### [Deleting all records in a database table](https://stackoverflow.com/questions/5322298/deleting-all-records-in-a-database-table)
+ * object.delete_all
+ * object.count
+
 * **create!** raises an exception while **create** returns the object (unsaved object if it does not pass validations).
 * **save!** raises an error while **save** returns true/false.
 * save does not take attributes, create does.
