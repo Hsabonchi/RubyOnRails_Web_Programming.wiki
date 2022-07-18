@@ -16,6 +16,11 @@
 2. * >change Id from type Integer to type uuid
   * > create_table :reminders,  _**id: :uuid**_ do |t|
 
+
+***
+
+
+
 ## Sample Example
 ```
 `class CreateRefunds < ActiveRecord::Migration[7.0]`
@@ -50,3 +55,22 @@
 => ["id", "event_id", "created_at", "updated_at"]`
 > `Refund.attribute_names`
 > `=> ["id", "event_id", "created_at", "updated_at"]`
+
+***
+## enum
+
+Adding an enum to an existing model is as simple as adding an integer column to that table. You can generate a new migration by using the following bash command:
+> `
+> $ bundle exec rails g migration AddStatusToUsers status:integers
+> This will generate the following migration:
+
+> class AddStatusToUsers < ActiveRecord::Migration[6.0]
+>   def change
+>     add_column :users, :status, :integer, default: 0
+>   end
+> end
+> `
+
+`> Run the migration using bundle exec `rails db: migrate`. In your User model, you need to define the enum as:`
+
+
