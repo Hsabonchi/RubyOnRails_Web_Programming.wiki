@@ -16,10 +16,10 @@
  * 
 `
 
-`
+<pre>
 git checkout main
 git pull origin main
 git checkout staging
 git reset --hard origin/main
 git push origin staging --force
-`
+</pre>
