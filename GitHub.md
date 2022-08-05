@@ -14,6 +14,11 @@
  * git pull origin main
  * npm install
  * 
+
+## remove gitignore file from remote repo
+<pre>
+git rm -rf .gitignore
+</pre>
 `
 
 <pre>
