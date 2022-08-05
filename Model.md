@@ -33,7 +33,7 @@
 `end`
 
 ```
-3. * > Last step is to run `bundle exec rails db: migrate`
+3. * > Last step is to run `bundle exec rails db:migrate`
 ***
 * > Error constraint "fk_rails_3793fddbe7" cannot be implemented DETAIL: Key columns "event_id" and "id" are of incompatible types: bigint and uuid.
   * > Add ,type: :uuid. in the migration file --> foreign_key: true,
