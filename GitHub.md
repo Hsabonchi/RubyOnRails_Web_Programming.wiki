@@ -9,15 +9,13 @@
 > * [Git tutorial 1](https://devconnected.com/how-to-switch-branch-on-git/)
 > * [Git tutorial 2](https://learngitbranching.js.org/)
 > * [Git tutorial Berkeley ](https://inst.eecs.berkeley.edu/~cs61b/fa19/docs/using-git.html).
+> * [Git tutorial remove files -1 How to delete a file from a Git repo ](https://www.youtube.com/watch?v=1LEDY1S8FSc).
+> * [Git tutorial remove files -2](https://www.youtube.com/watch?v=T8E6gT0oaDI).
 
-`* git checkout package-lock.json
+` How to pull a specific file from staging. 
+ * git checkout package-lock.json
  * git pull origin main
  * npm install
- * 
-
-## remove gitignore file from remote repo
-<pre>
-git rm -rf .gitignore
 </pre>
 `
 
